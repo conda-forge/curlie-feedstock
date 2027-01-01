@@ -1,5 +1,5 @@
 context:
-  version: "1.8.2"
+  version: "1.9.0"
 
 package:
   name: curlie
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/rs/curlie/archive/v${{ version }}.tar.gz
-  sha256: 846ca3c5f2cca60c15eaef24949cf49607f09bdd68cbe9d81a2a026e434fa715
+  sha256: dcddb62f4dcc4664e0f39fbb35e138dc41cc4235f80bac0868b6dea82cea675f
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
